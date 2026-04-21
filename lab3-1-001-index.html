@@ -1,0 +1,223 @@
+<title>图书活动专区</title>
+<link type="text/css" rel="stylesheet" href="lab3-1-001-index.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="网站 Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">首页</a></li>
+                <li><a href="#">图书分类</a></li>
+                <li><a href="#hot">热门推荐</a></li>
+                <li><a href="#new">新书上市</a></li>
+                <li><button id="login-btn">登录</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <aside class="left-sidebar">
+            <h2>图书分类专区</h2>
+            <ul>
+                <li><a href="#">传世文学宝典</a></li>
+                <li><a href="#">鸿篇历史巨著</a></li>
+                <li><a href="#">深邃哲学典籍</a></li>
+                <li><a href="#">前沿科技文献</a></li>
+                <li><a href="#">权威社科论著</a></li>
+                <li><a href="#">精妙艺术佳作</a></li>
+                <li><a href="#">神圣宗教经典</a></li>
+                <li><a href="#">趣味儿童读物</a></li>
+                <li><a href="#">实用生活指南</a></li>
+            </ul>
+        </aside>
+        <section class="middle-content">
+            <div class="book-display">
+                <div class="book-item">
+                    <img src="img/book1.jpg" alt="图书1">
+                    <div class="book-hover">
+                        <p>东野圭吾温情力作《解忧杂货店》，小小信箱连通现实与梦想。用爱与理解治愈心灵，给你满满的温暖与力量。</p>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="img/book2.jpg" alt="图书2">
+                    <div class="book-hover">
+                        <p>《平凡的世界》描绘70年代末至80年代中期社会变革，孙少安等青年不屈奋斗，平凡人书写不凡人生传奇。</p>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="img/book3.jpg" alt="图书3">
+                    <div class="book-hover">
+                        <p>《云边有个小卖部》，王莺莺和少年程霜温暖了少年刘十三。平凡日常满是烟火气，治愈着每颗疲惫心灵。</p>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="img/book4.jpg" alt="图书4">
+                    <div class="book-hover">
+                        <p>《草房子》油麻地的草房子错落，桑桑等孩子在其间嬉戏成长。纯真岁月，在纸墨间晕染，勾勒出童年最美的诗。</p>
+                    </div>
+                </div>
+            </div>
+            <h2 id="hot">热门推荐</h2>
+            <div class="hot-recommend">
+                <div class="recommend-item">
+                    <img src="img/hot1.jpg" alt="热门图书 1">
+                    <p>《活着》是余华代表作，讲述福贵从富家子弟到孤苦老人的一生，亲人逐一离世，他却仍坚韧活着，揭示生命本真意义。</p>
+                </div>
+                <div class="recommend-item">
+                    <img src="img/hot2.jpg" alt="热门图书 2">
+                    <p>《边城》是沈从文经典之作，以湘西茶峒为背景，讲述翠翠与傩送的爱情悲剧，展现了人性美与湘西风情，质朴动人又满含哀伤。</p>
+                </div>
+                <div class="recommend-item">
+                    <img src="img/hot3.jpg" alt="热门图书 3">
+                    <p>《我与地坛》是史铁生散文代表作，写他在地坛的思索感悟，回忆母亲，在痛苦中探寻生命意义，文字深沉触动人心。</p>
+                </div>
+            </div>
+            <h2 id="new">新书上市</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>书名</th>
+                        <th>作者</th>
+                        <th>出版日期</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>《我要从南走到北》</td>
+                        <td>徐则臣</td>
+                        <td>2026 - 01 - 01</td>
+                    </tr>
+                    <tr>
+                        <td>《风中有只渡渡鸟》</td>
+                        <td>毕晓南</td>
+                        <td>2026 - 04 - 30</td>
+                    </tr>
+                    <tr>
+                        <td>《暗河》</td>
+                        <td>苏菲.索玛</td>
+                        <td>2026 - 03 - 20</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <aside class="right-sidebar">
+            <h2>促销信息</h2>
+            <p>全场图书 8 折优惠！</p>
+        </aside>
+    </main>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <!-- 标签切换 -->
+            <div class="tab">
+                <button class="tablinks active" onclick="openTab(event, 'login')">登录</button>
+                <button class="tablinks" onclick="openTab(event, 'register')">注册</button>
+            </div>
+
+            <div id="login" class="tabcontent" style="display: block;">
+                <div class="form">
+                    <input type="text" id="login-username" name="user" placeholder="手机号/昵称/邮箱" required>
+                    <input type="password" id="login-password" name="pass" placeholder="密码" required>
+                </div>
+                <p class="agree">登录即同意<a href="#">用户协议、隐私政策</a></p>
+                <div class="but">
+                    <input type="submit" id="login-submit" value="登录">
+                </div>
+                <ul class="register">
+                    <li><a href="#" onclick="openTab(event, 'register')">立即注册</a></li>
+                    <li><a href="#">忘记密码</a></li>
+                </ul>
+            </div>
+
+            <div id="register" class="tabcontent">
+                <div class="form">
+                    <input type="text" id="reg-username" name="user" placeholder="用户名" required>
+                    <input type="email" id="reg-email" name="email" placeholder="邮箱" required>
+                    <input type="password" id="reg-password" name="pass" placeholder="密码" required>
+                    <input type="password" id="reg-confirm" name="confirm" placeholder="确认密码" required>
+                </div>
+                <div class="but">
+                    <input type="submit" id="register-submit" value="注册">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function openTab(evt, tabName) {
+            let tabcontent = document.getElementsByClassName("tabcontent");
+            for (let i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            let tablinks = document.getElementsByClassName("tablinks");
+            for (let i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.classList.add("active");
+        }
+
+        let modal = document.getElementById("login-modal");
+        let btn = document.getElementById("login-btn"); // 触发登录框的按钮（需在页面中添加）
+        let span = document.getElementsByClassName("close")[0];
+
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        document.getElementById('register-submit').addEventListener('click', function (e) {
+            e.preventDefault();
+            let username = document.getElementById('reg-username').value;
+            let email = document.getElementById('reg-email').value;
+            let password = document.getElementById('reg-password').value;
+            let confirm = document.getElementById('reg-confirm').value;
+
+            // 基础校验
+            if (password !== confirm) {
+                alert('密码不匹配');
+                return;
+            }
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            let userExists = users.find(user => user.username === username);
+            if (userExists) {
+                alert('用户已存在');
+                return;
+            }
+
+            users.push({ username, email, password });
+            localStorage.setItem('users', JSON.stringify(users));
+            alert('注册成功');
+            openTab(e, 'login'); // 注册成功切换到登录页
+        });
+
+        document.getElementById('login-submit').addEventListener('click', function (e) {
+            e.preventDefault();
+            let username = document.getElementById('login-username').value;
+            let password = document.getElementById('login-password').value;
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            let user = users.find(user =>
+                (user.username === username || user.email === username)
+                && user.password === password
+            );
+
+            if (user) {
+                alert('登录成功');
+                modal.style.display = "none";
+            } else {
+                alert('用户名或密码错误');
+            }
+        });
+    </script>
+</body>
+
+</html>
